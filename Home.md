@@ -2,14 +2,14 @@ Willkommen auf der Physik-1-Mechanik-und-Thermodynamik-Nebenfach wiki!
 
 ###Was ist eine elektronische Lernhilfe?###
 Eine elektronische Lernhilfe ist nichts anderes als eine an das klassische Lernkastensystem angelehnte Lernhilfe. Früher wurden Lernkastensysteme auch als "Lernmaschine" bezeichnet. Die Vorteile der digitalen Umsetzung sind wie folgt:
-+Keine Mengenbeschränkung:
-++Verwaltung der Lerninhalte erfolgt durch das Programm (empfohlen wird Anki)
-++Quasi unbegrenzter Platz für Inhalte, man trägt nicht mehrere Kilo Papier mit sich herum
-+Höhere Flexibilität: durch quelloffene Software und die Möglichkeit für Portierungen ist eine Anwendung auf fast jedem System denkbar - insbesondere auf Smartphones für unterwegs
-+Nachhaltigkeit: es gehen weder Karten verloren, noch müssen Karten produziert werden
-+Zeitersparnis: man kann durch Nutzung einer Creative Commons Lizenz die Karten anderer Nutzer weiterverwenden und verbessern
-+Dynamische Entwicklung: durch die stetige Weiterentwicklung wird das System immer besser
-+Lesbarkeit: durch die Nutzung gängiger Satzprogramme können ansprechende und vor allem leicht lesbare Karten umgesetzt werden. Keine eingescannten handschriftlich erstellten Karten, welche nur schwer lesbar sind. Man kann verschiedene Designkonzepte ausprobieren um den effizientesten Lerneffekt zu erzielen
++ Keine Mengenbeschränkung:
+++ Verwaltung der Lerninhalte erfolgt durch das Programm (empfohlen wird Anki)
+++ Quasi unbegrenzter Platz für Inhalte, man trägt nicht mehrere Kilo Papier mit sich herum
++ Höhere Flexibilität: durch quelloffene Software und die Möglichkeit für Portierungen ist eine Anwendung auf fast jedem System denkbar - insbesondere auf Smartphones für unterwegs
++ Nachhaltigkeit: es gehen weder Karten verloren, noch müssen Karten produziert werden
++ Zeitersparnis: man kann durch Nutzung einer Creative Commons Lizenz die Karten anderer Nutzer weiterverwenden und verbessern
++ Dynamische Entwicklung: durch die stetige Weiterentwicklung wird das System immer besser
++ Lesbarkeit: durch die Nutzung gängiger Satzprogramme können ansprechende und vor allem leicht lesbare Karten umgesetzt werden. Keine eingescannten handschriftlich erstellten Karten, welche nur schwer lesbar sind. Man kann verschiedene Designkonzepte ausprobieren um den effizientesten Lerneffekt zu erzielen
 
 ###Wie kann ich zum Projekt beitragen?###
 Zuallererst: nutze die Lernkarten! Du wirst sehr schnell feststellen was verbessert werden kann. Tips und Anregungen, sowie Arbeitsabläufe findest du in der Wiki.
@@ -19,10 +19,10 @@ Git ist ein System zur Versionskontrolle (version control system, VCS). Es ermö
 
 ###Warum Anki?###
 Es gibt mehrere Gründe Anki zu nutzen:
--es ist open source
--es wird aktiv entwickelt
--es ist ausgereift und funktioniert
--es gibt bereits portierungen für smartphones
+- es ist open source
+- es wird aktiv entwickelt
+- es ist ausgereift und funktioniert
+- es gibt bereits portierungen für smartphones
 Grundsätzlich kann aber jedes passende Lernprogramm verwendet werden, sofern das Konzept dafür umsetzbar ist (sprich: der zumindest teilautomatisierte Import von Grafiken)
 
 ###Ich kann nicht gut Physik, aber gut programmieren - kann ich helfen?###
@@ -34,9 +34,9 @@ Anschließend benutzt du die Lernhilfe wie üblich, d.h. um bereits gelernte Inh
 
 ###Wie soll ich mein Können richtig einschätzen? Das Programm sagt mir nicht ob ich etwas wußte oder nicht.###
 Gehe einfach nach deinem Bauchgefühl vor. Ich würde folgende Einschätzung vorschlagen:
-*du weißt sofort die richtige Antwort: nimm den längstmöglichen Zeitraum zur Wiedervorlage
-*du weißt ungefähr die richtige Antwort: nimm den mittleren Zeitraum zur Wiedervorlage
-*du hast keine Ahnung, bzw. deine Antwort war komplett falsch: nimm den kürzesten Zeitraum zur Wiedervorlage
+* du weißt sofort die richtige Antwort: nimm den längstmöglichen Zeitraum zur Wiedervorlage
+* du weißt ungefähr die richtige Antwort: nimm den mittleren Zeitraum zur Wiedervorlage
+* du hast keine Ahnung, bzw. deine Antwort war komplett falsch: nimm den kürzesten Zeitraum zur Wiedervorlage
 Wichtig: insbesondere bei Formeln ist es *nicht* wichtig exakt jedes einzelne Element zu wissen, es genügt oft die Formeln häufig zu *sehen*. Zusätzlich empfiehlt es sich auch mal Aufgaben zu rechnen, Diversität hift. Wenn du auf eine solche Formel triffst und einen besseren Weg weißt sie zu verstehen oder sie zu merken, warum erstellst du nicht gleich eine neue, zusätzliche Karte?
 
 ###Ich verstehe eine Karte nicht###

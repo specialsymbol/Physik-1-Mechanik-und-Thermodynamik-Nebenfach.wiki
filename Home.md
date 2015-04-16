@@ -1,6 +1,6 @@
 Willkommen auf der Physik-1-Mechanik-und-Thermodynamik-Nebenfach wiki!
 
-##Was ist eine elektronische Lernhilfe?##
+###Was ist eine elektronische Lernhilfe?###
 Eine elektronische Lernhilfe ist nichts anderes als eine an das klassische Lernkastensystem angelehnte Lernhilfe. Früher wurden Lernkastensysteme auch als "Lernmaschine" bezeichnet. Die Vorteile der digitalen Umsetzung sind wie folgt:
 +Keine Mengenbeschränkung:
 ++Verwaltung der Lerninhalte erfolgt durch das Programm (empfohlen wird Anki)
@@ -11,7 +11,7 @@ Eine elektronische Lernhilfe ist nichts anderes als eine an das klassische Lernk
 +Dynamische Entwicklung: durch die stetige Weiterentwicklung wird das System immer besser
 +Lesbarkeit: durch die Nutzung gängiger Satzprogramme können ansprechende und vor allem leicht lesbare Karten umgesetzt werden. Keine eingescannten handschriftlich erstellten Karten, welche nur schwer lesbar sind. Man kann verschiedene Designkonzepte ausprobieren um den effizientesten Lerneffekt zu erzielen
 
-##Wie kann ich zum Projekt beitragen?##
+#Wie kann ich zum Projekt beitragen?#
 Zuallererst: nutze die Lernkarten! Du wirst sehr schnell feststellen was verbessert werden kann. Tips und Anregungen, sowie Arbeitsabläufe findest du in der Wiki.
 
 ##Was ist dieses Git?##

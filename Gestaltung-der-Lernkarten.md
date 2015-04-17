@@ -1,7 +1,7 @@
 Die Gestaltung der Lernkarten beschränkt sich insbesondere im Fach Physik auf zwei Kernelemente:
 
 1. Die Gestaltung der Lernkarte selber
-2. Die Gestaltung der Formeln
+1. Die Gestaltung der Formeln
 
 **Gestaltung der Lernkarte an sich**
 

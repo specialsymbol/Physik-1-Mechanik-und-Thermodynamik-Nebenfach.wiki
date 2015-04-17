@@ -1,17 +1,18 @@
 Die Gestaltung der Lernkarten beschränkt sich insbesondere im Fach Physik auf zwei Kernelemente:
 
 1 Die Gestaltung der Lernkarte selber
-1 Die Gestaltung der Formeln
+2 Die Gestaltung der Formeln
 
-***Gestaltung der Lernkarte an sich***
+**Gestaltung der Lernkarte an sich**
 
 Oberste Priorität hat die *schnelle Erfassbarkeit* der Lernkarte. Man sollte optimalerweise *auf einen Blick* den Inhalt erfassen können. Um dies zu gewährleisten sollte die Karte so einfach wie möglich strukturiert sein. Außerdem empfiehlt es sich eine serifenlose Schrift zu verwenden, da diese im allgemeinen schneller zu lesen sind (Quelle!). Schließlich sollte die Schriftart nicht zu klein gewählt werden, in der ersten Version dieser Lernhilfe wurden 24pt für den Textkörper (die Antwort) und 32pt für den Titel (die Frage) gewählt.
 
-****Automatisierung****
+***Automatisierung***
 
 Wichtiges Element des vorliegenden Konzeptes ist die Möglichkeit, die Lernkarten *automatisiert* für den Import vorbereiten zu können. Dies wird mithilfe einer Stapelverarbeitung (Link zum Wikiartikel) realisiert. Um eine Stapelverarbeitung zu ermöglichen ist es notwendig bestimmte Layoutvorgaben einzuhalten: der Titel und der Textkörper müssen sich *immer* in festgelegten Bereichen der Karte befinden. In der ersten Version wurden die Karten im Format 1024x860 exportiert, wobei der Titel eine Höhe von 240 px hatte und der Körper eine Höhe von 1024-240 = 784 px.
 
-***Gestaltung der Formeln***
+**Gestaltung der Formeln**
+
 Auch für Formeln gilt: sie sollten so leicht lesbar wie möglich sein. Dies wird wieder durch eine passende Gestaltung erreicht und durch eine geeignete Schriftart unterstützt. Für die Formeln hat sich nach einigen Versuchen ebenfalls eine serifenlose Schriftart von Vorteil erwiesen. Im Fall von LibreOffice lässt sich die im Formeleditor verwendete Schriftart wie folgt ändern: (Neue Seite?).
 
 Um ein übersichtliches Layout zu erhalten bieten sich mehrere Möglichkeiten an. Zuerst ist es sicher die Strukturierung der Formelelemente an sich, d.h. die sinnvolle Verwendung von Brüchen, Klammern und ähnlichem (Beispiel vielleicht?). Eine weitere Möglichkeit ist die Verwendung von farblicher Kodierung, um beispielsweise Zusammenhänge herauszustellen oder einzelne Komponenten auf einen Blick hervorzuheben.

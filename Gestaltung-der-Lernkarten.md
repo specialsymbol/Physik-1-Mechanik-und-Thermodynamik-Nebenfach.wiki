@@ -9,7 +9,7 @@ Oberste Priorität hat die *schnelle Erfassbarkeit* der Lernkarte. Man sollte op
 
 ***Automatisierung***
 
-Wichtiges Element des vorliegenden Konzeptes ist die Möglichkeit, die Lernkarten *automatisiert* für den Import vorbereiten zu können. Dies wird mithilfe einer Stapelverarbeitung (Link zum Wikiartikel) realisiert. Um eine Stapelverarbeitung zu ermöglichen ist es notwendig bestimmte Layoutvorgaben einzuhalten: der Titel und der Textkörper müssen sich *immer* in festgelegten Bereichen der Karte befinden. In der ersten Version wurden die Karten im Format 1024x860 exportiert, wobei der Titel eine Höhe von 240 px hatte und der Körper eine Höhe von 1024-240 = 784 px.
+Das wichtigste Element des vorliegenden Konzeptes ist die Möglichkeit, die Lernkarten *automatisiert* für den Import in das Lernprogramm vorbereiten zu können. Dies wird mithilfe einer Stapelverarbeitung (Link zum Wikiartikel) realisiert. Um eine Stapelverarbeitung zu ermöglichen ist es notwendig bestimmte Layoutvorgaben einzuhalten: der Titel und der Textkörper müssen sich *immer* in festgelegten Bereichen der Karte befinden. In der ersten Version wurden die Karten im Format 1024x860 exportiert, wobei der Titel eine Höhe von 240 px hatte und der Körper eine Höhe von 1024-240 = 784 px.
 
 **Gestaltung der Formeln**
 

@@ -5,7 +5,7 @@ Die Gestaltung der Lernkarten beschränkt sich insbesondere im Fach Physik auf z
 
 **Gestaltung der Lernkarte an sich**
 
-Oberste Priorität hat die *schnelle Erfassbarkeit* der Lernkarte. Man sollte optimalerweise *auf einen Blick* den Inhalt erfassen können. Um dies zu gewährleisten sollte die Karte so einfach wie möglich strukturiert sein. Außerdem empfiehlt es sich eine serifenlose Schrift zu verwenden, da diese im allgemeinen schneller zu lesen sind (Quelle!). Schließlich sollte die Schriftart nicht zu klein gewählt werden, in der ersten Version dieser Lernhilfe wurden 24pt für den Textkörper (die Antwort) und 32pt für den Titel (die Frage) gewählt.
+Oberste Priorität hat die *schnelle Erfassbarkeit* der Lernkarte. Man sollte optimalerweise *auf einen Blick* den Inhalt erfassen können. Um dies zu gewährleisten sollte die Karte so einfach wie möglich strukturiert sein. Außerdem empfiehlt es sich eine serifenlose Schrift zu verwenden, da diese im allgemeinen schneller zu lesen sind (Quelle!). Schließlich sollte die Schriftart nicht zu klein gewählt werden, in der ersten Version dieser Lernhilfe wurden 24pt für den Textkörper (die Antwort) und 32pt für den Titel (die Frage) gewählt. Wichtige Textelemente können *kursiv*, _unterstrichen_ oder __fett__ hervorgehoben werden.
 
 ***Automatisierung***
 

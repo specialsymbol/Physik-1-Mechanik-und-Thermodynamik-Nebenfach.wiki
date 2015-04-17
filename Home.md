@@ -15,7 +15,7 @@ Eine elektronische Lernhilfe ist nichts anderes als eine an das klassische Lernk
 Zuallererst: nutze die Lernkarten! Du wirst sehr schnell feststellen was verbessert werden kann. Tips und Anregungen, sowie Arbeitsabläufe findest du in der Wiki.
 
 ###Was ist dieses Git?###
-Git ist ein System zur Versionskontrolle (version control system, VCS). Es ermöglicht es mehreren Nutzern gleichzeitig an einem Projekt zu arbeiten und sorgt für eine konsistente Form der Inhalte: das heißt, es sorgt dafür dass von einem Nutzer erstellte Änderungen auch anderen Nutzern zugänglich gemacht werden, sofern es an verschiedenen Teilen geschieht. Aktuell gibt es noch eine Einschränkung, doch dazu später mehr.
+Git ist ein System zur Versionskontrolle (version control system, VCS). Es ermöglicht es mehreren Nutzern gleichzeitig an einem Projekt zu arbeiten und sorgt für eine konsistente Form der Inhalte: das heißt, es sorgt dafür dass von einem Nutzer erstellte Änderungen auch anderen Nutzern zugänglich gemacht werden, sofern es an verschiedenen Teilen geschieht. Aktuell gibt es noch eine Einschränkung, doch dazu später mehr. Das Versionsverwaltungssystem Git benutzt harte Links beim Klonen von lokalen Repositories. Da Git in der Regel die gesamte Historie eines Projekts lokal verfügbar hält, lässt sich auf diese Weise Speicherplatz sparen. https://www.kernel.org/pub/software/scm/git/docs/git-clone.html
 
 ###Warum Anki?###
 Es gibt mehrere Gründe Anki zu nutzen:

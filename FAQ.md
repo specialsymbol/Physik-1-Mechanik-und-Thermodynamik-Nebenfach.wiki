@@ -41,3 +41,12 @@ Wichtig: insbesondere bei Formeln ist es *nicht* wichtig exakt jedes einzelne El
 
 ###Ich verstehe eine Karte nicht###
 Sehr gut! Versuche herauszufinden warum. Frag deinen Tutor oder Professor. Lies auf Wikipedia oder in Lehrbüchern. Wenn du verstanden hast wo du Schwierigkeiten hattest, verbessere die Karte oder erstelle eine zusätzliche.
+
+***Die Idee ist es also Spezialfälle auswendigzulernen?***
+Nein! Die Idee ist es sich Faktenwissen anzueignen. Spezialfälle sind sicher ebenfalls Faktenwissen, jedoch macht dies einfach wenig Sinn. Sinnvoller ist es sich allgemeingültige Prinzipien anzueignen, also die Allgemeinen Regeln und Vorgänge zu lernen.
+
+***Es geht also um Auswendiglernen?***
+Wieder nein. Es geht nicht darum bestimmte Antworten exakt zu reproduzieren. Wenn er Ansatz von Wissen als neuronale Verbindungen im Gehirn zutrifft dann ist es Ziel, die den Lernstoff betreffende neuronale Verbindungen zu schaffen oder zu verstärken: schlußendlich ist dies eine Methode das neuronale Netzwerk hinsichtlich des Lernstoffs zu trainieren
+
+***Aber allgemeine Prinzipien sind viel zu kompliziert! Es macht doch mehr Sinn sich einfache Spezialfälle zu merken***
+Allgemeine Prinzipien können von verschiedenen Richtungen betrachtet werden und in einfachere Konzepte aufgebrochen werden. Wichtig ist hierbei: nicht in einfach zu verstehende Spezialfälle. Es geht nicht darum den Inhalt einer Karte vollständig zu memorisieren oder zu verstehen, sondern darum, mit jeder Lernkarte bestimmte Aspekte des Lernstoffumfangs im Gehirn zu verstärken. Das Verständnis ist ein Prozess, der darauf aufbaut. Wenn man die verschiedenen Aspekte allgemeingültiger Regeln im Gedächtnis vorhält erkennt man irgendwann das zugrundeliegender Muster - es bildet sich das Verständnis dafür heraus. Aus diesem Grund sind Spezialfälle nicht zielführend: sie lassen sich zwar leichter nachvollziehen oder sogar verstehen, bieten für sich aber keinen Zugang zu den zugrundeliegenden Prinzipien. Umgekehrt jedoch lassen sich Spezialfälle eines einmal verstandenen allgemeingültigen Prinzips sehr leicht zusätzlich lernen, da sie auf das bereits vorhandene Netzwerk aufbauen. Gleichzeitig bieten sich so weitere Verständnisansätze, d.h. das betreffende neuronale Netzwerk wird weiter ausgebaut und verstärkt.

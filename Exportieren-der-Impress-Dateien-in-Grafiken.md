@@ -1,0 +1,1 @@
+In diesem Schritt wird beschrieben wie man die Impress-Dateien in Grafiken exportiert.

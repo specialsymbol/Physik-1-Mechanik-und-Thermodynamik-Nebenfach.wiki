@@ -26,7 +26,7 @@ Abschließend holt man sich die aktuellste auf Github gespeicherte Version des P
 
     git pull
 
-Später ist vor dem ausführen dieses Befehls darauf zu achten dass die letzten *lokalen* Änderung in einem **commit** gespeichert wurden. Für mehr Informationen siehe die interne Hilfe von git (zu öffnen mit den Kommando 'git help befehl', also beispielsweise in dem Fall 'git help pull' sowie 'git help merge' und 'git help rebase' für weiterführende Informationen.
+Später ist vor dem ausführen dieses Befehls darauf zu achten dass die letzten *lokalen* Änderung in einem **commit** gespeichert wurden. Für mehr Informationen siehe die interne Hilfe von git (zu öffnen mit den Kommando `git help befehl`, also beispielsweise in dem Fall `git help pull` sowie `git help merge` und `git help rebase` für weiterführende Informationen.
 
 ###Eigene Änderungen / das eigene geänderte Repository anderen zur Verfügung stellen###
 
@@ -46,10 +46,11 @@ Der Schalter     -m     definiert hier einfach die folgenden Zeichen (in Anführ
 
 Dadurch wird ein neuer "Commit" (Beitrag) gespeichert.
 
-Der Unterschied zu     git add     scheint der zu sein, dass     git commit     am besten dann ausgeführt wird wenn man einen größeren Arbeitschritt abgeschlossen hat, während     git add     auch Zwischenschritte erfasst. Man könnte auch     git commit     für Zwischenschritte verwenden, dadurch wird es allerdings unübersichtlich.
+Der Unterschied zu `git add` scheint der zu sein, dass `git commit` am besten dann ausgeführt wird wenn man einen größeren Arbeitschritt abgeschlossen hat, während `git add` auch Zwischenschritte erfasst. Man könnte auch `git commit` für Zwischenschritte verwenden, dadurch wird es allerdings unübersichtlich.
 
 Hierdurch können Änderungen leicht verfolgt und, falls notwendig, auch rückgängig gemacht werden.
 
 Abschließend müssen die Änderungen auch den anderen zugänglich gemacht werden:
 Dies erreicht man durch Ausführen des Befehls
-
+    git push
+Hiermit werden sämtliche lokalen Beiträge wieder auf Github hochgeladen und damit allen anderen zur Verfügung gestellt.

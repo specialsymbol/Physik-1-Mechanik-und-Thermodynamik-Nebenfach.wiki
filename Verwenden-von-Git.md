@@ -14,19 +14,20 @@ In der Git-Bash führt man nun den folgenden Befehl aus:
 Hiermit wird das Verzeichnis für Git initialisiert, unter anderem wird das (versteckte) Verzeichnis .git angelegt. *(Es ist nicht ganz klar, ob man diesen Schritt überhaupt braucht, da im übernächsten Schritt ein bereits existierendes Repository von Github geladen wird)*
 
 ###Das aktuelle gemeinsame Repository herunterladen###
+
 Als nächstes führt man den Befehl
 
     git remote add origin https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach.git
 
 aus.
 
-Hiermit wird die Quelle für die auf github gespeicherten Dateien festgelegt. Dieser Befehl muß normalerweise nur einmal ausgeführt werden.
+Hiermit wird die Quelle für die auf Github gespeicherten Dateien festgelegt. Dieser Befehl muß normalerweise nur einmal ausgeführt werden.
 
 Abschließend holt man sich die aktuellste auf Github gespeicherte Version des Projekts in das lokale Verzeichnis:
 
     git pull
 
-Später ist vor dem ausführen dieses Befehls darauf zu achten dass die letzten *lokalen* Änderung in einem **commit** gespeichert wurden. Für mehr Informationen siehe die interne Hilfe von git (zu öffnen mit den Kommando `git help befehl`, also beispielsweise in dem Fall `git help pull` sowie `git help merge` und `git help rebase` für weiterführende Informationen.
+Später ist vor dem ausführen dieses Befehls darauf zu achten dass die letzten *lokalen* Änderungen in einem **commit** gespeichert wurden. Für mehr Informationen siehe die interne Hilfe von Git (zu öffnen mit den Kommando `git help befehl`, also beispielsweise in dem Fall `git help pull` sowie `git help merge` und `git help rebase` für weiterführende Informationen).
 
 ###Eigene Änderungen / das eigene geänderte Repository anderen zur Verfügung stellen###
 

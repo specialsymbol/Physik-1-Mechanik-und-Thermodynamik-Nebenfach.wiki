@@ -13,6 +13,7 @@ In der Git-Bash führt man nun den folgenden Befehl aus:
 
 Hiermit wird das Verzeichnis für Git initialisiert, unter anderem wird das (versteckte) Verzeichnis .git angelegt. *(Es ist nicht ganz klar, ob man diesen Schritt überhaupt braucht, da im übernächsten Schritt ein bereits existierendes Repository von Github geladen wird)*
 
+###Das aktuelle gemeinsame Repository herunterladen###
 Als nächstes führt man den Befehl
 
     git remote add origin https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach.git
@@ -25,18 +26,17 @@ Abschließend holt man sich die aktuellste auf Github gespeicherte Version des P
 
     git pull
 
-(mehr gleich)
+Später ist vor dem ausführen dieses Befehls darauf zu achten dass die letzten *lokalen* Änderung in einem **commit** gespeichert wurden. Für mehr Informationen siehe die interne Hilfe von git (zu öffnen mit den Kommando 'git help befehl', also beispielsweise in dem Fall 'git help pull' sowie 'git help merge' und 'git help rebase' für weiterführende Informationen.
 
-
-### later ###
+###Eigene Änderungen / das eigene geänderte Repository anderen zur Verfügung stellen###
 
 Hat man neue Dateien erstellt (beispielsweise eine neue Formel, oder eine neue Graphik), kann man überprüfen ob und wie das Repository geändert wurde
 
-   git status
+    git status
 
 und die neuen Dateien hinzufügen:
 
-   git add .
+    git add .
 
 Dieser Befehl fügt nicht nur neue Dateien dem Index hinzu, er entfernt auch Dateien oder speichert *geänderte* Dateien ab. Im Prinzip kann man diesen Befehl jederzeit ausführen wenn man etwas geändert hat. Ist man mit einer Aufgabe fertig (beispielsweise dem kompletten Erstellen einer Lernkarte), so führt man den folgenden Befehl aus:
 

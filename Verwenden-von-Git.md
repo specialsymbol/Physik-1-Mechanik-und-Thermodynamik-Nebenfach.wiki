@@ -52,5 +52,7 @@ Hierdurch können Änderungen leicht verfolgt und, falls notwendig, auch rückg�
 
 Abschließend müssen die Änderungen auch den anderen zugänglich gemacht werden:
 Dies erreicht man durch Ausführen des Befehls
+
     git push
+
 Hiermit werden sämtliche lokalen Beiträge wieder auf Github hochgeladen und damit allen anderen zur Verfügung gestellt.

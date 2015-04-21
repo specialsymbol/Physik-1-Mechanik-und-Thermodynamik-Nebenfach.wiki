@@ -47,7 +47,7 @@ Der Schalter     -m     definiert hier einfach die folgenden Zeichen (in Anführ
 
 Dadurch wird ein neuer "Commit" (Beitrag) gespeichert.
 
-Der Unterschied zu `git add` scheint der zu sein, dass `git commit` am besten dann ausgeführt wird wenn man einen größeren Arbeitschritt abgeschlossen hat, während `git add` auch Zwischenschritte erfasst. Man könnte auch `git commit` für Zwischenschritte verwenden, dadurch wird es allerdings unübersichtlich.
+Der Unterschied zu `git add` scheint der zu sein, dass `git commit` am besten dann ausgeführt wird wenn man einen größeren Arbeitschritt abgeschlossen hat, während `git add` auch Zwischenschritte erfasst. Man könnte auch `git commit -a` für Zwischenschritte verwenden, dadurch wird es allerdings unübersichtlich.
 
 Hierdurch können Änderungen leicht verfolgt und, falls notwendig, auch rückgängig gemacht werden.
 

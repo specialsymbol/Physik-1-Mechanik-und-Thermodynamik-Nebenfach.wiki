@@ -39,7 +39,9 @@ und die neuen Dateien hinzufügen:
 
     git add .
 
-Dieser Befehl fügt nicht nur neue Dateien dem Index hinzu, er entfernt auch Dateien oder speichert *geänderte* Dateien ab. Im Prinzip kann man diesen Befehl jederzeit ausführen wenn man etwas geändert hat. Ist man mit einer Aufgabe fertig (beispielsweise dem kompletten Erstellen einer Lernkarte), so führt man den folgenden Befehl aus:
+Dieser Befehl fügt nicht nur neue Dateien dem Index hinzu, er speichert auch geänderte Dateien ab, oder entfernt Dateien (wenn man den Schalter `-A` verwendet: `git add -A .`). Im Prinzip kann man diesen Befehl jederzeit ausführen wenn man etwas geändert hat. Durch diesen Befehl werden Dateien dem sogenannten **Staging**-Bereich hinzugefügt. Eine ausführlichere Erklärung dazu findet sich beispielsweise [hier](http://de.gitready.com/beginner/2009/01/18/the-staging-area.html).
+
+Ist man mit einer Aufgabe fertig (beispielsweise dem kompletten Erstellen einer Lernkarte), so führt man den folgenden Befehl aus:
 
     git commit -m "Beschreibung der Aktion"
 

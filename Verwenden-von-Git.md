@@ -5,7 +5,7 @@ Anschließend legt man ein Verzeichnis an, hierfür empfiehlt sich entweder der 
 
 Als nächstes öffnet man die die Git-Bash mit Rechtsklick auf das angelegte Verzeichnis:
 
-![Kontextmenü zum Öffnen der Git-Bash](http://i.imgur.com/Ahn8aVF.png)
+![Kontextmenü zum Öffnen der Git-Bash](http://i.imgur.com/uliCtcr.png)
 
 In der Git-Bash führt man nun den folgenden Befehl aus:
 

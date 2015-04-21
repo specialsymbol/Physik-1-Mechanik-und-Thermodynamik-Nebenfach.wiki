@@ -58,4 +58,4 @@ Dies erreicht man durch Ausführen des Befehls
 
     git push
 
-Hiermit werden sämtliche lokalen Beiträge wieder auf Github hochgeladen und damit allen anderen zur Verfügung gestellt.
+Hiermit werden sämtliche lokalen Beiträge (**Commits**!) wieder auf Github hochgeladen und damit allen anderen zur Verfügung gestellt.

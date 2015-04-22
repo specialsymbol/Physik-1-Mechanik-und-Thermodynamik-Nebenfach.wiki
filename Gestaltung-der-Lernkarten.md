@@ -19,7 +19,10 @@ Um ein übersichtliches Layout zu erhalten bieten sich mehrere Möglichkeiten an
 Weiterhin kann man im Formeleditor die Abstände zwischen einzelnen Elementen anpassen, jedoch führt das nicht vollständig zu dem erwünschten Ergebnis, so dass man momentan noch manuell Anpassungen vornehmen muß.
 
 Eine Liste der häufigsten Anpassungen ist:
-* Zwischen einzelnen Variablen empfiehlt es sich einen kleinen Abstand zu lassen. Dieser ersetzt sozusagen den Malpunkt: `~ cdot ~ ≙`
+* Zwischen einzelnen Variablen empfiehlt es sich einen kleinen Abstand
+    \` 
+zu lassen. Dieser ersetzt sozusagen den Malpunkt: 
+    ~ cdot ~ ≙ \`
 * Brüche und Klammern, aber auch Summen- und Integralzeichen werden wiederum durch einen kleinen Abstand vom Rest der Formeln abgegrenzt (man kann auch hier sich ein gedachtes Malzeichen ersetzt denken).
 * Operatoren wie `+ , - , x` werden von einem großen Abstand eingerahmt: ` ~+~ , ~-~ , ~times~ , ~cdot~ , ~=~ `. Das gleiche gilt natürlich auch wenn diese in Kombination vorkommen, wie beispielsweise `~= csup {"!"}~`.
 

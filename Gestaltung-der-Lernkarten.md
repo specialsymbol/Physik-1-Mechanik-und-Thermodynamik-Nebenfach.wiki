@@ -21,7 +21,7 @@ Weiterhin kann man im Formeleditor die Abstände zwischen einzelnen Elementen an
 Eine Liste der häufigsten Anpassungen ist:
 * Zwischen einzelnen Variablen empfiehlt es sich einen kleinen Abstand zu lassen:
 
-    \`
+     \`
 
 Dieser ersetzt sozusagen den Malpunkt:
 

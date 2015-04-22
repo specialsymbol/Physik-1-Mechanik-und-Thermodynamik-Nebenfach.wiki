@@ -6,7 +6,7 @@ Notepad ++
 sowie die Kommandozeile von Windows 7 (jede andere Shell ginge auch)
 
 
-1. Exportieren der Lernkarten aus dem Satzprogramm (Libreoffice)
+1. [Exportieren der Lernkarten aus dem Satzprogramm (Libreoffice)](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Exportieren-der-Impress-Dateien-in-Grafiken)
 
 1. Aufteilen der Lernkarten in Frage- und Antwortteil (Gimp 2 mit DBP Plugin)
 1. Erstellen einer Liste der Dateinamen der Frage- und Antwortgrafiken

@@ -35,14 +35,13 @@ Weiterhin kann man im Formeleditor die Abstände zwischen einzelnen Elementen an
 Eine Liste der häufigsten Anpassungen ist:
 * Zwischen einzelnen Variablen empfiehlt es sich einen kleinen Abstand ("\`") zu lassen
 Dieser ersetzt sozusagen den Malpunkt: ~ cdot ~ ≙ \`
-
-* Brüche und Klammern, aber auch Summen- und Integralzeichen werden wiederum durch einen kleinen Abstand vom Rest der Formeln abgegrenzt (man kann auch hier sich ein gedachtes Malzeichen ersetzt denken).
-* Operatoren wie `+ , - , x` werden von einem großen Abstand eingerahmt: ` ~+~ , ~-~ , ~times~ , ~cdot~ , ~=~ `. Das gleiche gilt natürlich auch wenn diese in Kombination vorkommen, wie beispielsweise `~= csup {"!"}~`.
-* Formelsymbole, wie =, +, -, Malzeichen und ähnliche Strukturierungen einer Formel sind grundsätzlich beiderseits von einer großen Lücke (`~`) einzufassen.
+* Bei jeglichen Produkten ist es sinnvoll die einzelnen Faktoren mit einer kleinen Lücke ("`") zu trennen. Insbesondere macht dies vor oder nach Klammern, sowie Brüchen, Summen und Integralen Sinn. Nabla, Delta oder ähnliches hingegen sollten von dem verknüpften Ausdruck nicht getrennt werden.
+* Brüche und Klammern, aber auch Summen- und Integralzeichen sollten durch einen kleinen Abstand vom Rest der Formeln abgegrenzt (man kann auch hier sich ein gedachtes Malzeichen ersetzt denken).
+* Formelsymbole, wie `=, +, -`, Malzeichen und ähnliche Strukturierungen einer Formel sind grundsätzlich beiderseits von einer großen Lücke (`~`) einzufassen: ` ~+~ , ~-~ , ~times~ , ~cdot~ , ~=~ `. Das gleiche gilt natürlich auch wenn diese in Kombination vorkommen, wie beispielsweise `~= csup {"!"}~`.
 * Große Abstände `~` ersetzen kleine Abstände: es gibt keine zwei Abstände nebeneinander, eine Ausnahme sind Trenner, beispielsweise wenn Text oder ein Pfeil einzelne Formeln trennt.
-* Zusammenhänge können mit Colorierungen verdeutlicht werden!
 * Brüche sollten immer mit Bruchstrich ausgeschrieben werden. Dabei sollte der Bruch ein möglichst homogenes Element bilden
 * Wurzeln grundsätzlich als Wurzel schreiben, nicht als Bruch im Exponenten - ausgeschrieben lässt sich die Struktur viel schneller erfassen.
+* Zusammenhänge können mit Colorierungen verdeutlicht werden!
 * Bei jeglichen Produkten ist es sinnvoll die einzelnen Faktoren mit einer kleinen Lücke ("\`") zu trennen. Insbesondere macht dies vor oder nach Klammern, sowie Brüchen, Summen und Integralen Sinn. Nabla, Delta oder ähnliches hingegen sollten von dem verknüpften Ausdruck nicht getrennt werden.
 * Die große Lücke (`~`) wird auch in Brüchen verwendet, in hoch- bzw. tiefgestellten Ausdrücken wie Grenzen von Integralen, limes oder in Exponenten wird hingegen die kleine Lücke ("\`") verwendet.
 * Es macht Sinn zur besseren Übersichtlichkeit im Formeleditor (also nicht für die dargestellte Formel) vor jedem (Un-)Gleichheitszeichen eine neue Zeile anzufangen, mit Ausnahme des ersten.

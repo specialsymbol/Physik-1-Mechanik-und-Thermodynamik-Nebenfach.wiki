@@ -29,3 +29,12 @@ Große Abstände `~` ersetzen kleine Abstände ```: es gibt keine zwei Abstände
 
 Wichtigste Eigenschaft sollte die einfache Erfassbarkeit der Inhalte sein. Dabei geht es nicht nur um eine möglichst *verständliche* Präsentation, sondern auch um eine möglichst gute Lesbarkeit. Unter anderem wird so ein hohes Lerntempo ermöglicht, vor allem jedoch wird so das möglichst intuitive Erfassen des Inhalts gefördert. Daher bieten sich serifenlose Schriftarten an. Serifenlose Schriftarten werden aus diesem Grund beispielsweise besonders häufig in Präsentationen verwendet. Neue serifenlose Schriftarten werden speziell unter dem Gesichtspunkt der besseren Lesbarkeit weiterentwickelt, auch um eine möglichst einfache Zugänglichkeit zu gewährleisten (siehe dazu beispielsweise diese [Überlegungen](https://www.microsoft.com/typography/ctfonts/wordrecognition.aspx über die Erfassbarkeit von Schriftarten)).
 Es empfiehlt sich im Sinne des Open-Source-Zugangs möglichst Schriftarten zu verwenden, welche ebenfalls einer Open Source Lizenz unterliegen. Ein guter Anlaufpunkt hierfür sind [von Google bereitgestellte Schriftarten] (http://www.google.com/fonts/#), beispielsweise [Inconsolata](http://www.google.com/fonts/specimen/Inconsolata). Da bei der Konzeption solche Überlegungen nachrangig waren, wurde in der ersten Fassung noch Segoe UI von Microsoft verwendet, unter anderem weil mit Segoe UI Symbol ein umfassender Unicode-Zeichensatz verfügbar ist.
+
+###Verwendung von Symbolen###
+
+Gelegentlich ist es sinnvoll, Formelelemente oder mathematische Symbole direkt im Textkörper einzubauen und keine Formeln zu verwenden, beispielsweise wenn der Textfluss nicht aufgebrochen werden soll um eine gute Lesbarkeit zu erhalten. In diesem Fall findet man die benötigten Symbole in der Unicode-Tabelle. Hierbei sind die wichtigsten Blöcke:
+* [miscellaneous mathematical symbols A](http://unicode-table.com/en/blocks/miscellaneous-mathematical-symbols-a/)
+* [letterlike symbols](http://unicode-table.com/en/blocks/letterlike-symbols/)
+* [mathematical operators](http://unicode-table.com/en/blocks/mathematical-operators/)
+* [arrows](http://unicode-table.com/en/blocks/arrows/)
+[suplemental arrows A](http://unicode-table.com/en/blocks/suplemental-arrows-a/)

@@ -42,6 +42,5 @@ Dieser ersetzt sozusagen den Malpunkt: ~ cdot ~ ≙ \`
 * Brüche sollten immer mit Bruchstrich ausgeschrieben werden. Dabei sollte der Bruch ein möglichst homogenes Element bilden
 * Wurzeln grundsätzlich als Wurzel schreiben, nicht als Bruch im Exponenten - ausgeschrieben lässt sich die Struktur viel schneller erfassen.
 * Zusammenhänge können mit Colorierungen verdeutlicht werden!
-* Bei jeglichen Produkten ist es sinnvoll die einzelnen Faktoren mit einer kleinen Lücke ("\`") zu trennen. Insbesondere macht dies vor oder nach Klammern, sowie Brüchen, Summen und Integralen Sinn. Nabla, Delta oder ähnliches hingegen sollten von dem verknüpften Ausdruck nicht getrennt werden.
 * Die große Lücke (`~`) wird auch in Brüchen verwendet, in hoch- bzw. tiefgestellten Ausdrücken wie Grenzen von Integralen, limes oder in Exponenten wird hingegen die kleine Lücke ("\`") verwendet.
 * Es macht Sinn zur besseren Übersichtlichkeit im Formeleditor (also nicht für die dargestellte Formel) vor jedem (Un-)Gleichheitszeichen eine neue Zeile anzufangen, mit Ausnahme des ersten.

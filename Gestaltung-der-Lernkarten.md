@@ -43,9 +43,11 @@ Dieser ersetzt sozusagen den Malpunkt:
 
 * Brüche und Klammern, aber auch Summen- und Integralzeichen werden wiederum durch einen kleinen Abstand vom Rest der Formeln abgegrenzt (man kann auch hier sich ein gedachtes Malzeichen ersetzt denken).
 * Operatoren wie `+ , - , x` werden von einem großen Abstand eingerahmt: ` ~+~ , ~-~ , ~times~ , ~cdot~ , ~=~ `. Das gleiche gilt natürlich auch wenn diese in Kombination vorkommen, wie beispielsweise `~= csup {"!"}~`.
-
-Große Abstände `~` ersetzen kleine Abstände: es gibt keine zwei Abstände nebeneinander, eine Ausnahme sind Trenner, beispielsweise wenn Text oder ein Pfeil einzelne Formeln trennt.
-
-* Brüche sollten immer mit Bruchstrich ausgeschrieben werden. Dabei sollte der Bruchstrich ein möglichst homogenes Element bilden
+* Formelsymbole, wie =, +, -, Malzeichen und ähnliche Strukturierungen einer Formel sind grundsätzlich beiderseits von einer großen Lücke (`~`) einzufassen.
+* Große Abstände `~` ersetzen kleine Abstände: es gibt keine zwei Abstände nebeneinander, eine Ausnahme sind Trenner, beispielsweise wenn Text oder ein Pfeil einzelne Formeln trennt.
 * Zusammenhänge können mit Colorierungen verdeutlicht werden!
+* Brüche sollten immer mit Bruchstrich ausgeschrieben werden. Dabei sollte der Bruch ein möglichst homogenes Element bilden
 * Wurzeln grundsätzlich als Wurzel schreiben, nicht als Bruch im Exponenten - ausgeschrieben lässt sich die Struktur viel schneller erfassen.
+* Bei jeglichen Produkten ist es sinnvoll die einzelnen Faktoren mit einer kleinen Lücke ("\`") zu trennen. Insbesondere macht dies vor oder nach Klammern, sowie Brüchen, Summen und Integralen Sinn. Nabla, Delta oder ähnliches hingegen sollten von dem verknüpften Ausdruck nicht getrennt werden.
+* Die große Lücke (`~`) wird auch in Brüchen verwendet, in hoch- bzw. tiefgestellten Ausdrücken wie Grenzen von Integralen, limes oder in Exponenten wird hingegen die kleine Lücke ("\`") verwendet.
+* Es macht Sinn zur besseren Übersichtlichkeit im Formeleditor (also nicht für die dargestellte Formel) vor jedem (Un-)Gleichheitszeichen eine neue Zeile anzufangen, mit Ausnahme des ersten.

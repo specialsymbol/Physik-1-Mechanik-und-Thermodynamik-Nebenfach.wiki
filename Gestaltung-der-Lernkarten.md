@@ -3,15 +3,15 @@ Die Gestaltung der Lernkarten beschränkt sich insbesondere im Fach Physik auf z
 1. Die Gestaltung der Lernkarte selber
 1. Die Gestaltung der Formeln
 
-**Gestaltung der Lernkarte an sich**
+###Gestaltung der Lernkarte an sich###
 
 Oberste Priorität hat die *schnelle Erfassbarkeit* der Lernkarte: man sollte optimalerweise *auf einen Blick* den Inhalt erfassen können. Um dies zu gewährleisten sollte die Karte so einfach wie möglich strukturiert sein. Dies trifft im übrigen auch auf den Inhalt zu! Außerdem empfiehlt es sich eine serifenlose Schrift zu verwenden, da diese im allgemeinen schneller zu lesen sind (Quelle!). Schließlich sollte die Schriftart nicht zu klein gewählt werden, in der ersten Version dieser Lernhilfe wurden 24pt für den Textkörper (die Antwort) und 32pt für den Titel (die Frage) gewählt. Wichtige Textelemente können *kursiv*, _unterstrichen_ oder __fett__ hervorgehoben werden.
 
-***Automatisierung***
+###Automatisierung###
 
 Das wichtigste Element des vorliegenden Konzeptes ist die Möglichkeit, die Lernkarten *automatisiert* für den Import in das Lernprogramm vorbereiten zu können. Dies wird mithilfe einer Stapelverarbeitung (Link zum Wikiartikel) realisiert. Um eine Stapelverarbeitung zu ermöglichen, ist es notwendig bestimmte Layoutvorgaben einzuhalten: der Titel und der Textkörper müssen sich *immer* in festgelegten Bereichen der Karte befinden. In der ersten Version wurden die Karten im Format 1024x860 exportiert, wobei der Titel eine Höhe von 240 px hatte und der Körper eine Höhe von 1024-240 = 784 px.
 
-**Gestaltung der Formeln**
+###Gestaltung der Formeln###
 
 Auch für Formeln gilt: sie sollten so leicht lesbar wie möglich sein. Dies wird wieder durch eine passende Gestaltung erreicht und durch eine geeignete Schriftart unterstützt. Für die Formeln hat sich nach einigen Versuchen ebenfalls eine serifenlose Schriftart von Vorteil erwiesen. Im Fall von LibreOffice lässt sich die im Formeleditor verwendete Schriftart wie folgt ändern: (Neue Seite?).
 
@@ -24,3 +24,8 @@ Eine Liste der häufigsten Anpassungen ist:
 * Operatoren wie `+ , - , x` werden von einem großen Abstand eingerahmt: ` ~+~ , ~-~ , ~times~ , ~cdot~ , ~=~ `. Das gleiche gilt natürlich auch wenn diese in Kombination vorkommen, wie beispielsweise ` {=} csup {"!"} `.
 
 Große Abstände `~` ersetzen kleine Abstände ```: es gibt keine zwei Abstände nebeneinander, eine Ausnahme sind Trenner, beispielsweise wenn Text oder ein Pfeil einzelne Formeln trennt.
+
+### Erscheinungsbild der Inhalte ###
+
+Wichtigste Eigenschaft sollte die einfache Erfassbarkeit der Inhalte sein. Dabei geht es nicht nur um eine möglichst *verständliche* Präsentation, sondern auch um eine möglichst gute Lesbarkeit. Unter anderem wird so ein hohes Lerntempo ermöglicht, vor allem jedoch wird so das möglichst intuitive Erfassen des Inhalts gefördert. Daher bieten sich serifenlose Schriftarten an. Serifenlose Schriftarten werden aus diesem Grund beispielsweise besonders häufig in Präsentationen verwendet. Neue serifenlose Schriftarten werden speziell unter dem Gesichtspunkt der besseren Lesbarkeit weiterentwickelt, auch um eine möglichst einfache Zugänglichkeit zu gewährleisten (siehe dazu beispielsweise diese [Überlegungen](https://www.microsoft.com/typography/ctfonts/wordrecognition.aspx über die Erfassbarkeit von Schriftarten)).
+Es empfiehlt sich im Sinne des Open-Source-Zugangs möglichst Schriftarten zu verwenden, welche ebenfalls einer Open Source Lizenz unterliegen. Ein guter Anlaufpunkt hierfür sind [von Google bereitgestellte Schriftarten] (http://www.google.com/fonts/#), beispielsweise [Inconsolata](http://www.google.com/fonts/specimen/Inconsolata). Da bei der Konzeption solche Überlegungen nachrangig waren, wurde in der ersten Fassung noch Segoe UI von Microsoft verwendet, unter anderem weil mit Segoe UI Symbol ein umfassender Unicode-Zeichensatz verfügbar ist.

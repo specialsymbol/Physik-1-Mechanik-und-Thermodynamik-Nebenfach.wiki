@@ -32,6 +32,10 @@ Dieser ersetzt sozusagen den Malpunkt:
 
 Große Abstände `~` ersetzen kleine Abstände: es gibt keine zwei Abstände nebeneinander, eine Ausnahme sind Trenner, beispielsweise wenn Text oder ein Pfeil einzelne Formeln trennt.
 
+* Brüche sollten immer mit Bruchstrich ausgeschrieben werden. Dabei sollte der Bruchstrich ein möglichst homogenes Element bilden
+* Zusammenhänge können mit Colorierungen verdeutlicht werden!
+* Wurzeln grundsätzlich als Wurzel schreiben, nicht als Bruch im Exponenten - ausgeschrieben lässt sich die Struktur viel schneller erfassen.
+
 ### Erscheinungsbild der Inhalte ###
 
 Wichtigste Eigenschaft sollte die einfache Erfassbarkeit der Inhalte sein. Dabei geht es nicht nur um eine möglichst *verständliche* Präsentation, sondern auch um eine möglichst gute Lesbarkeit. Unter anderem wird so ein hohes Lerntempo ermöglicht, vor allem jedoch wird so das möglichst intuitive Erfassen des Inhalts gefördert. Daher bieten sich serifenlose Schriftarten an. Serifenlose Schriftarten werden aus diesem Grund beispielsweise besonders häufig in Präsentationen verwendet. Neue serifenlose Schriftarten werden speziell unter dem Gesichtspunkt der besseren Lesbarkeit weiterentwickelt, auch um eine möglichst einfache Zugänglichkeit zu gewährleisten (siehe dazu beispielsweise diese [Überlegungen](https://www.microsoft.com/typography/ctfonts/wordrecognition.aspx über die Erfassbarkeit von Schriftarten)).

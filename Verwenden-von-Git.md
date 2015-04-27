@@ -25,7 +25,8 @@ Hiermit wird die Quelle für die auf Github gespeicherten Dateien festgelegt. Di
 
 Abschließend holt man sich die aktuellste auf Github gespeicherte Version des Projekts in das lokale Verzeichnis:
 
-    git pull
+    git fetch --all
+    git reset --hard origin/master
 
 Später ist vor dem ausführen dieses Befehls darauf zu achten dass die letzten *lokalen* Änderungen in einem **commit** gespeichert wurden. Für mehr Informationen siehe die interne Hilfe von Git (zu öffnen mit den Kommando `git help befehl`, also beispielsweise in dem Fall `git help pull` sowie `git help merge` und `git help rebase` für weiterführende Informationen).
 

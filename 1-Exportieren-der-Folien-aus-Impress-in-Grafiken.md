@@ -31,6 +31,7 @@ Hier entfernt man das Häkchen vor `Create title page`, wodurch verhindert wird 
 
 B07
 
+### Grafikformat festlegen
 Abschließend legt man das Exportformat für die Grafiken fest (`PNG`), wählt `High resolution (1024x768 pixels)` aus und stellt sicher, dass sowohl keine Soundeffekte generiert werden (`Export sounds when slide advances`) und `Export hidden slides` deaktiviert ist (damit versteckte Tafeln nicht mitexportiert werden):
 
 B08

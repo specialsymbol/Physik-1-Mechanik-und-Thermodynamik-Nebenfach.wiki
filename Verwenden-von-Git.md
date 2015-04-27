@@ -28,7 +28,7 @@ Abschließend holt man sich die aktuellste auf Github gespeicherte Version des P
     git fetch --all
     git reset --hard origin/master
 
-Später ist vor dem ausführen dieses Befehls darauf zu achten dass die letzten *lokalen* Änderungen in einem **commit** gespeichert wurden. Für mehr Informationen siehe die interne Hilfe von Git (zu öffnen mit den Kommando `git help befehl`, also beispielsweise in dem Fall `git help pull` sowie `git help merge` und `git help rebase` für weiterführende Informationen).
+Später ist vor dem ausführen dieses Befehls darauf zu achten dass die letzten *lokalen* Änderungen in einem **commit** gespeichert und auf den Server geladen wurden. Für mehr Informationen siehe die interne Hilfe von Git (zu öffnen mit den Kommando `git help befehl`, also beispielsweise in dem Fall `git help reset` sowie `git help merge` und `git help rebase` für weiterführende Informationen).
 
 ###Eigene Änderungen / das eigene geänderte Repository anderen zur Verfügung stellen###
 

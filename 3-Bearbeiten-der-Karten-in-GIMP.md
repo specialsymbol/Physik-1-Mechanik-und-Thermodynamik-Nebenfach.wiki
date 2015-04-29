@@ -21,3 +21,8 @@ Nach Aufrufen des Plugins öffnet sich dessen Fenster:
 D03
 
 Zuerst werden die Quelldateien hinzugefügt. Diese befinden sich nach der Ausführung des Skripts in einem Unterordner `UE` in dem Ordner, in welchem das Skript ausgeführt wurde:
+
+D04
+
+Hier wählt man alle Dateien auf und klickt anschließend auf "Add".
+

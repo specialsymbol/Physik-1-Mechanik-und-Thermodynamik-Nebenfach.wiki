@@ -1,5 +1,4 @@
-#Wie erstelle ich selber Karten?#
-
+###Wie erstelle ich selber Karten?
 Lernkarten erstellen ist nicht schwer.
 Zuerst benötigst du ein Programm mit welchem du Grafiken, bevorzugt im .png-Format ([Portable Network Graphics](https://de.wikipedia.org/wiki/Portable_Network_Graphics)), erstellen kannst. Es geht auch .jpg, Hauptsache, die Datei weist wenig Artefakte bei der Komprimierung auf und ist nicht allzu groß. Beispiele für solche Programme sind [Libreoffice](https://de.libreoffice.org/), [OpenOffice.org](https://www.openoffice.org/de/), oder eine [LaTeX](http://www.latex-project.org/)-Distribution, wie beispielsweise [MiKTeX ](http://miktex.org/) - oder auch [Microsoft Office](http://www.microsoftstore.com/store/msde/de_DE/cat/ThemeID.35463100/categoryID.64873300).
 

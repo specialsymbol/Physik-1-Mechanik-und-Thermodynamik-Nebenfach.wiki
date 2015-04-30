@@ -4,6 +4,10 @@
 
 [Vorüberlegungen zur Anwendbarkeit des Konzepts](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Eine-elektronische-Lernhilfe-f%C3%BCr-Physik%3F)
 
+[Entscheidungsfindung für die verwendeten Programme](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Entscheidungsfindung-f%C3%BCr-die-verwendeten-Programme)
+* [Open Access](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Entscheidungsfindung-f%C3%BCr-die-verwendeten-Programme#open-access)
+* [Verwendete Programme](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Entscheidungsfindung-f%C3%BCr-die-verwendeten-Programme#verwendete-programme)
+
 [Selber Karten erstellen](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Konzept-der-Umsetzung)
 * [Layout](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Erstellen-der-Lernkarten-%28Layout%29)
 * [Gestaltung](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Gestaltung-der-Lernkarten)

@@ -25,7 +25,8 @@ Selbstverständlich kann die Datei auch aus der Kommandozeile direkt aufgerufen 
 
 Einige Punkte, die bei der Anwendung zu beachten sind:
 
-1. Die Datei sollte *ausschließlich* in einem Verzeichnis verwendet werden, welches dediziert für diesen Vorgang verwendet wird! **WARNUNG**: Alle bearbeiteten Verzeichnisse und darin vorhandene *überflüssige* Dateien werden bei Ausführung unwiderruflich gelöscht. Als *überflüssig* gelten alle Dateien, die für den Import in Anki nicht benötigt werden!
+1. Die Datei sollte *ausschließlich* in einem Verzeichnis verwendet werden, welches dediziert für diesen Vorgang verwendet wird! 
+**WARNUNG**: Alle bearbeiteten Verzeichnisse und darin vorhandene *überflüssige* Dateien werden bei Ausführung unwiderruflich gelöscht. Als *überflüssig* gelten alle Dateien, die für den Import in Anki nicht benötigt werden!
 1. ALLE Unterverzeichnisse (mit Ausnahme eines eventuell vorhandenen Verzeichnis `UE`) werden bearbeitet
 1. Eine wiederholte Anwendung ändert an bereits für den Import bzw. die Weiterverarbeitung in GIMP vorbereiteten Dateien nichts
 1. Die Namen der im Ausführungsverzeichnis vorhandenen Unterordner werden für die Benennung der darin vorhandenen Grafiken verwendet, daher ist auf eine sinnvolle Bennenung zu achten

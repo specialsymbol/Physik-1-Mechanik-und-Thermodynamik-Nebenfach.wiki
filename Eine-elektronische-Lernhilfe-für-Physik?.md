@@ -2,7 +2,7 @@
 
 Die kurze Antwort lautet: ja, sicher!
 
-### Grundlagen ###
+### Lerntheoretische Grundlagen ###
 
 Eine etwas längere Antwort muß zugleich die Frage beantworten: "Was ist überhaupt *lernen*?". Eine der ältesten wissenschaftlichen Lerntheorien ist der
 
@@ -28,9 +28,9 @@ Zuerst wird den Studierenden eine Sammlung an spezifischen "Reizen" geboten. Die
 
 Nicht zuletzt gibt es Hinweise darauf (ohne Quelle, das habe ich persönlich nur irgendwo mal gelesen), dass Wissen (also Faktenwissen, wie es durch die Lernhilfe vermittelt wird) ein selbstverstärkender Neuronaler Prozess sein könnte. In etwa wird dies so erklärt, dass im Gehirn bei einem Lernvorgang zwischen Synapsen Verbindungen angelegt und *verstärkt* werden - umso stärker, je häufiger die entsprechenden Verbindungen genutzt werden. Dies könnte den Lernprozess durch Wiederholung auf neuraler Ebene erklären. Insbesondere würde deutlich, dass durch das Lernen von *ähnlichem* Wissen ebenfalls eine, möglicherweise nur periphere, Reizung der Zielbereiche im neuronalen Netzwerk(!) stattfindet: selbst Wissen, welches nur peripher bestimmte Fakten berührt, führt bei diesem zu einer Verstärkung und damit zu einem Lerneffekt. Diese Möglichkeit habe ich versucht ganz konkret im vorliegenden Konzept einer elektronischen Lernhilfe auszunutzen, indem ich beispielsweise invertierte Fragestellungen (sozusagen Probleme rückwärts betrachtet) aufgenommen habe oder durch alternative Formulierungen eines Problems leicht variierte Reize setze. Dieses Prinzip deckt sich übrigens mit der Lerntheorie des *differenziellen Lernens*, welche gerade an der Musikhochschule Wien im Rahmen einer Dissertation ausgearbeitet werid. Im Prinzip gilt also: mehr ist besser und gleichzeitig Variation ist gut. Durch den Wegfall der Beschränkungen physischer Lernsysteme (einerseits eine ganz einfach praktikable Beschränkung durch die schiere *Masse*, also die Anzahl der Lernkarten, andererseits durch den *Verwaltungsaufwand*) wird dieses Konzept erst richtig viabel. Dank der Computerunterstützung und vor allem der Möglichkeit zur Kollabaration durch Vernetzung (insbesondere durch die Verwendung eines Versionsverwaltungssystems wie Github!) ist es so möglich eine sich weiterentwickelnde allgemeine Lernhilfe zu schaffen - auch für Physik.
 
-### Schlußfolgerung und Anwendung
+## Benutzung der Lernhilfe
 
-Es ist also möglich, sich mit Lernkarten effektiv und effizient Faktenwissen anzueignen, welches dann als Grundlage für Verständnis und darauf aufbauend höhere Fähigkeitskonzepte dient.
+Es ist also möglich, sich mit Lernkarten effektiv und effizient Faktenwissen anzueignen, welches dann als Grundlage für Verständnis und darauf aufbauend höhere Fähigkeitskonzepte dient (siehe hierfür auch [Revised taxonomy of the cognitive domain following Anderson and Krathwohl (2001)](http://www.learningandteaching.info/learning/bloomtax.htm)).
 
 Ein optimaler Lernablauf mit den Lernkarten sieht daher wie folgt aus:
 * Besuch der Vorlesung um einen Überblick über den Lernstoff zu erhalten, sowie um ein grundlegendes Verständnis zu erlangen

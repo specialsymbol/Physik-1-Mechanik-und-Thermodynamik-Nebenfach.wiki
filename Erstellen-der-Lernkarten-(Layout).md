@@ -4,6 +4,6 @@ Ein wichtiges Element des vorliegenden Konzepts ist die größtmögliche Automat
 * Die Antworten und Fragen fallen insgesamt kreativer aus, da der einfache Weg einfach alles aufzuschreiben versperrt ist.
     * Durch die Selektion findet sowohl beim Erstellen wie auch beim Nachvollziehen ein Verständnisprozess statt. 
     * Zusätzlich sind so verschiedene Herangehensweisen an ein Problem viabel: man kann nicht *zuviel* lernen, jeder verknüpfte Input bewirkt eine Verstärkung der Verankerung der Inhalte
-
+    * Durch Variation der Herangehensweisen findet eine bessere Stimulation statt
 
 Um die automatisierte Weiterverarbeitung zu garantieren ist es unabdingbar ein gewisses Grundlayout einzuhalten. Dies lässt sich im verwendeten LibreOffice Impress sehr einfach umsetzen, indem man die Vorlage "Titel/Untertitel" auswählt. Bei dieser sind bereits zwei Bereiche vordefiniert, ein kleinerer für den Titel (der Bereich für die Frage) und ein größerer für den Untertitel (der Bereich für die Antwort).

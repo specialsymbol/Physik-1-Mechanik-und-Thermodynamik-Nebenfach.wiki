@@ -2,7 +2,9 @@
 
 Die kurze Antwort lautet: ja, sicher!
 
-Eine etwas längere Antwort muß zugleich die Frage beantworten: "Was ist überhaupt *lernen*?". Eine der ersten wissenschaftlichen Lerntheorien ist der
+### Grundlagen ###
+
+Eine etwas längere Antwort muß zugleich die Frage beantworten: "Was ist überhaupt *lernen*?". Eine der ältesten wissenschaftlichen Lerntheorien ist der
 
 ***Behaviorismus***
 
@@ -25,3 +27,14 @@ Das vorliegende Konzept einer elektronischen Lernhilfe versucht genau diesen Pro
 Zuerst wird den Studierenden eine Sammlung an spezifischen "Reizen" geboten. Diese können gemäß dem Behaviorismus durch Wiederholung *trainiert* werden. Anschließend kann der Studierende selber die Lernhilfe aufgrund seiner Erfahrungen und Erkenntnisse *modifizieren*: Nachdem er Muster erkannt hat, also Verständnis über bestimmte Bereiche erlangt hat, kann er die Reize (also die Lernkarten) entsprechend seiner Erfahrungen verbessern, um nachfolgenden Studierenden eine optimierte Erfahrung zu bieten. Im Prinzip ist dies also eine Umsetzung kollaborativer Wissenskonstruktion auf einer abstrakten Ebene.
 
 Nicht zuletzt gibt es Hinweise darauf (ohne Quelle, das habe ich persönlich nur irgendwo mal gelesen), dass Wissen (also Faktenwissen, wie es durch die Lernhilfe vermittelt wird) ein selbstverstärkender Neuronaler Prozess sein könnte. In etwa wird dies so erklärt, dass im Gehirn bei einem Lernvorgang zwischen Synapsen Verbindungen angelegt und *verstärkt* werden - umso stärker, je häufiger die entsprechenden Verbindungen genutzt werden. Dies könnte den Lernprozess durch Wiederholung auf neuraler Ebene erklären. Insbesondere würde deutlich, dass durch das Lernen von *ähnlichem* Wissen ebenfalls eine, möglicherweise nur periphere, Reizung der Zielbereiche im neuronalen Netzwerk(!) stattfindet: selbst Wissen, welches nur peripher bestimmte Fakten berührt, führt bei diesem zu einer Verstärkung und damit zu einem Lerneffekt. Diese Möglichkeit habe ich versucht ganz konkret im vorliegenden Konzept einer elektronischen Lernhilfe auszunutzen, indem ich beispielsweise invertierte Fragestellungen (sozusagen Probleme rückwärts betrachtet) aufgenommen habe oder durch alternative Formulierungen eines Problems leicht variierte Reize setze. Dieses Prinzip deckt sich übrigens mit der Lerntheorie des *differenziellen Lernens*, welche gerade an der Musikhochschule Wien im Rahmen einer Dissertation ausgearbeitet werid. Im Prinzip gilt also: mehr ist besser und gleichzeitig Variation ist gut. Durch den Wegfall der Beschränkungen physischer Lernsysteme (einerseits eine ganz einfach praktikable Beschränkung durch die schiere *Masse*, also die Anzahl der Lernkarten, andererseits durch den *Verwaltungsaufwand*) wird dieses Konzept erst richtig viabel. Dank der Computerunterstützung und vor allem der Möglichkeit zur Kollabaration durch Vernetzung (insbesondere durch die Verwendung eines Versionsverwaltungssystems wie Github!) ist es so möglich eine sich weiterentwickelnde allgemeine Lernhilfe zu schaffen - auch für Physik.
+
+### Schlußfolgerung und Anwendung
+
+Es ist also möglich, sich mit Lernkarten effektiv und effizient Faktenwissen anzueignen, welches dann als Grundlage für Verständnis und darauf aufbauend höhere Fähigkeitskonzepte dient.
+
+Ein optimaler Lernablauf mit den Lernkarten sieht daher wie folgt aus:
+* Besuch der Vorlesung um einen Überblick über den Lernstoff zu erhalten, sowie um ein grundlegendes Verständnis zu erlangen
+* Benutzung der Lernkarten um gehörte Inhalte im Gedächtnis zu verankern
+* Bearbeiten der Übungsaufgaben, um die gelernten Inhalte abzurufen, in einen Kontext zu setzen und gleichzeitig zu vertiefen (Anmerkung: Übungsaufgaben dienen gleichzeitig dem Training der Fähigkeit Inhalte zu kontextualisieren. Für beste Erfolge ist es daher sinnvoll mehrere gleichartige (aber nicht identische, es genügt Variablen oder den Ausgangspunkt eines Problems zu variieren) und möglichst inkrementell schwierigere Aufgaben zu lösen, in der Größenordnung von etwa 10 Stück pro Typ Problem. Es ist weniger sinnvoll eine sehr komplizierte Aufgabe zu lösen, diese jedoch dann nur ein mal)
+* Wiederholte Benutzung der Lernkarten um bereits erlernte Inhalte im Gedächtnis aktiv zu halten, die Verwaltung der bereits gelernten Inhalte (die Zeitabstände der Wiedervorlage) wird hierbei weitgehend vom Programm übernommen
+* Verbessern der Lernkarten! Dieser Schritt ist tatsächlich aus zwei Gründen sinnvoll: erstens wird man dazu ermuntert sich mit dem Inhalt auseinanderzusetzen und eben mögliche Verbesserungen zu finden. Zweitens wird es der nächste Nutzer danken..

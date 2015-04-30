@@ -11,6 +11,8 @@ Als Lernprogramm wird [Anki](http://ankisrs.net/) verwendet.
 
 1. [Exportieren der Lernkarten aus dem Satzprogramm (Libreoffice) in Grafikdateien](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Exportieren-der-Impress-Dateien-in-Grafiken)
 
-1. Verwenden eines Skripts um automatisiert Importlisten zu erstellen und gleichzeitig die Grafikdateien für eine automatisierte Weiterverarbeitung mit Gimp und dem Stapelverarbeitungsplugin vorzubereiten
+1. [Verwenden eines Skripts um automatisiert Importlisten zu erstellen und gleichzeitig die Grafikdateien für eine automatisierte Weiterverarbeitung mit Gimp und dem Stapelverarbeitungsplugin vorzubereiten](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Generieren-der-Importlisten-f%C3%BCr-Anki-und-Vorbereiten-der-Grafiken-f%C3%BCr-die-Weiterbearbeitung-in-GIMP)
+
+1. [Automatisiertes Aufteilen in Fragen und Antworten mit dem DBP-Plugin in Gimp 2](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Automatisiertes-Aufteilen-der-Karten-in-Fragen-und-Antworten-mit-Hilfe-des-DBP-Plugins-in-Gimp-2)
 
 1. Import der Grafiken mit Hilfe der erstellten Importlisten in Anki

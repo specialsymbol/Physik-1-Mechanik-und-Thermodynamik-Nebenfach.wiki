@@ -12,4 +12,4 @@ Siehe hierzu auch den Abschnitt [Benutzung der Lernhilfe](https://github.com/spe
 
 ### Mitarbeiten ###
 
-Das Konzept der Lernhilfe ist absichtlich so offen wie möglich angelegt. Mithilfe ist jederzeit erwünscht und sinnvoll: nicht nur, dass die Lernhilfe verbessert wird, durch die vertiefende Beschäftigung mit der Materie ist auch ein erweiterter Verständnisprozess möglich (siehe auch [Lerntheoretische Ansätze](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Eine-elektronische-Lernhilfe-f%C3%BCr-Physik%3F)).
+Das Konzept der Lernhilfe ist absichtlich so offen wie möglich angelegt. Mithilfe ist jederzeit erwünscht und sinnvoll: nicht nur, dass die Lernhilfe verbessert wird, durch die vertiefende Beschäftigung mit der Materie ist auch ein erweiterter Verständnisprozess möglich (siehe auch [lerntheoretische Ansätze](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Eine-elektronische-Lernhilfe-f%C3%BCr-Physik%3F#lerntheoretische-grundlagen)).

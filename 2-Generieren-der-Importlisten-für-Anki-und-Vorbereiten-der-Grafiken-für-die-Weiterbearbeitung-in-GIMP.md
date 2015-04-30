@@ -20,7 +20,7 @@ Dieser Schritt wird vollständig von einem Batch-Script übernommen:
     :eof
     endlocal
 
-Dieses Script kann durch einen Doppelklick im Dateiexplorer aufgerufen werden. Hierfür speichert man den Inhalt in einer Datei namens `Name.bat` ab. Wichtig ist die Dateiendung `.bat`.
+Dieses Script kann durch einen Doppelklick im Dateiexplorer aufgerufen werden. Hierfür speichert man den Inhalt in einer Datei beispielsweise namens `skript.txt` ab und benennt die Endung der Datei in `.bat` um.
 Selbstverständlich kann die Datei auch aus der Kommandozeile direkt aufgerufen werden.
 
 Einige Punkte, die bei der Anwendung zu beachten sind:

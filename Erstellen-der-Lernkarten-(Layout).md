@@ -3,7 +3,7 @@ Ein wichtiges Element des vorliegenden Konzepts ist die größtmögliche Automat
 * Es reduziert eine Fehlerquelle: wären Fragen und Antworten auf verschiedenen Karten wäre die automatische Verarbeitung bei Verschiebung um ein oder mehr Elemente nicht mehr gewährleistet
 * Die Antworten und Fragen fallen insgesamt kreativer aus, da der einfache Weg einfach alles aufzuschreiben versperrt ist.
 ** Durch die Selektion findet sowohl beim Erstellen wie auch beim Nachvollziehen ein Verständnisprozess statt. 
-** Zusätzlich sind so verschiedene Herangehensweisen an ein Problem viabel: man kann nicht *zuviel* lernen, jeder verknüpfte Input bewirkt eine Verstärkung der Verankerung der Inhalte
+* * Zusätzlich sind so verschiedene Herangehensweisen an ein Problem viabel: man kann nicht *zuviel* lernen, jeder verknüpfte Input bewirkt eine Verstärkung der Verankerung der Inhalte
 
 
 Um die automatisierte Weiterverarbeitung zu garantieren ist es unabdingbar ein gewisses Grundlayout einzuhalten. Dies lässt sich im verwendeten LibreOffice Impress sehr einfach umsetzen, indem man die Vorlage "Titel/Untertitel" auswählt. Bei dieser sind bereits zwei Bereiche vordefiniert, ein kleinerer für den Titel (der Bereich für die Frage) und ein größerer für den Untertitel (der Bereich für die Antwort).

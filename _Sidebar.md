@@ -9,8 +9,8 @@
 [Anleitung](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/%28Inhalt%29-Arbeitsablauf-zum-Import-der-Lernkarten-in-das-Lernprogramm)
 
 1. [Export aus Libreoffice Impress](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/1-Exportieren-der-Folien-aus-Impress-in-Grafiken)
-1. [Erstellung der Importlisten für Anki und Vorbereiten zur Weiterverarbeitung in GIMP](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/2-Generieren-der-Importlisten-f%C3%BCr-Anki-und-Vorbereiten-der-Grafiken-f%C3%BCr-die-Weiterbearbeitung-in-GIMP)
-1. [Bearbeiten in GIMP](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/3-Bearbeiten-der-Karten-in-GIMP)
+1. [Erstellung der Importlisten für Anki und Vorbereiten zur Weiterverarbeitung in GIMP](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Generieren-der-Importlisten-f%C3%BCr-Anki-und-Vorbereiten-der-Grafiken-f%C3%BCr-die-Weiterbearbeitung-in-GIMP)
+1. [Bearbeiten in GIMP](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Automatisiertes-Aufteilen-der-Karten-in-Fragen-und-Antworten-mit-Hilfe-des-DBP-Plugins-in-Gimp-2)
 
 [Verwenden von Git](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Verwenden-von-Git)
 

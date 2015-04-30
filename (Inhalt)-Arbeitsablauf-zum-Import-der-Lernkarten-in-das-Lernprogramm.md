@@ -15,4 +15,4 @@ Als Lernprogramm wird [Anki](http://ankisrs.net/) verwendet.
 
 1. [Automatisiertes Aufteilen in Fragen und Antworten mit dem DBP-Plugin in Gimp 2](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Automatisiertes-Aufteilen-der-Karten-in-Fragen-und-Antworten-mit-Hilfe-des-DBP-Plugins-in-Gimp-2)
 
-1. Import der Grafiken mit Hilfe der erstellten Importlisten in Anki
+1. [Import der Grafiken mit Hilfe der erstellten Importlisten in Anki](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Import-der-Fragen-und-Antworten-mit-Hilfe-der-Importlisten-in-Anki)

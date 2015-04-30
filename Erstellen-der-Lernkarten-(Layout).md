@@ -1,5 +1,5 @@
 Ein wichtiges Element des vorliegenden Konzepts ist die größtmögliche Automatisierung der Weiterverarbeitung der Lernkarten, also der Export in Graphiken und der Import in das Lernprogramm. Dies wird mithilfe einer Stapelverarbeitung (Link zum Wikiartikel) realisiert. Um eine Stapelverarbeitung zu ermöglichen, ist es notwendig bestimmte Layoutvorgaben einzuhalten: **die Frage und die Antwort müssen sich *immer* in festgelegten Bereichen der Karte befinden**. Die Lernkarten werden also aufgeteilt, da auf jeder Karte anfangs sowohl Frage- als auch Antwortteil vorhanden ist. Dafür gibt es mehrere Gründe:
-* Die willkürliche Platzbeschränkung sorgt dafür, dass sowohl Frage als auch Antwort so einfach und knapp wie möglich gehalten werden
+* Die willkürliche Platzbeschränkung sorgt dafür, dass sowohl Frage als auch Antwort so einfach und knapp wie möglich gehalten werden, was die Zugänglichkeit erleichtert
 * Es reduziert eine Fehlerquelle: wären Fragen und Antworten auf verschiedenen Karten wäre die automatische Verarbeitung bei Verschiebung um ein oder mehr Elemente nicht mehr gewährleistet
 * Die Antworten und Fragen fallen insgesamt kreativer aus, da der einfache Weg versperrt ist. 
 

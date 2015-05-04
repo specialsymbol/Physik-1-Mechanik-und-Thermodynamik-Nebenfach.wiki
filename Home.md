@@ -9,6 +9,7 @@
 [Selber Karten erstellen](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Konzept-der-Umsetzung)
 * [Layout](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Erstellen-der-Lernkarten-%28Layout%29)
 * [Gestaltung](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Gestaltung-der-Lernkarten)
+* [Karten in LibreOffice Impress erstellen](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Seiten-erstellen-in-LibreOffice-Impress)
 
 * [Anleitung für den Export / Import](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Arbeitsablauf-zum-Import-der-Lernkarten-in-das-Lernprogramm)
 

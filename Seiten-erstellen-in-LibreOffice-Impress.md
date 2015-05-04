@@ -83,3 +83,36 @@ Per Rechtsklick auf eine Tafel in der "Slide Pane" lässt sich diese ausblenden 
 oder wieder anzeigen (`Show Slide`):
 
 22
+
+## Anpassen der Einstellungen im Formeleditor
+
+Die Schriftart lässt sich im Menüpunkt "Format" (erreichbar auch über `<Alt> , <o>`) unter dem Unterpunkt `Fonts...` einstellen:
+
+A01
+
+Um Schriftarten tatsächlich zu ändern klickt man auf `Modify`
+
+A02
+
+und wählt dort das zu ändernde Formelelement aus:
+
+A03
+
+Im sich öffnenden neuen Fenster kann man die Schriftart entsprechend auswählen.
+Ich habe Corbel verwendet, kursiv  (italics) für Variablen, ansonsten Standard. Eine Besonderheit dieser Schriftart ist dass sie Mediävalziffern enthält. Das bricht Ziffernfolgen etwas auf und macht sie so einerseits schwerer lesbar, hebt sie andererseits aber auch hervor. Ob das hilfreich für eine Lernhilfe ist oder nicht müsste man eingehender untersuchen, der Nachteil der schlechteren Lesbarkeit wird meiner Meinung nach durch die Variation wieder wettgemacht.
+
+Die Schriftgröße lässt sich ebenfalls im Menü "Format" einstellen, unter dem Punkt "Font Size...".
+
+A04
+
+Zu beachten ist, dass im Formeleditor eine Basisgröße festgelegt wird und einzelne Elemente proportional zu dieser Basisgröße skalieren:
+
+A05
+
+26pt gibt zusammen mit der Schriftart Corbel im Verhältnis zur im Fließtext auf den Lernkarten verwendeten Segoe UI bei 24pt ein stimmiges Bild.
+
+Als letzten Punkt kann man noch die Abstände zwischen den Formelelementen anpassen:
+
+A06
+
+Dies ist insbesondere für die Abstände von und zu Bruchstrichen sowie unter Wurzeln sinnvoll. Für die Abstände *zwischen* einzelnen Variablen und anderen Formelelementen ist dies eher weniger sinnvoll, da so einige Gestaltungsmöglichkeiten verloren gehen (beispielsweise der fehlende Abstand zwischen Nabla oder Delta und der betreffenden Variable) und die Formeln bei zu großen Abständen eher unangenehm zu lesen werden. Für bessere Formatierungen siehe auch [dieser Abschnitt](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Gestaltung-der-Lernkarten#gestaltung-der-formeln).

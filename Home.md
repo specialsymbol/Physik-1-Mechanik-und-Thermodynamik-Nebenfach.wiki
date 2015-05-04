@@ -1,6 +1,6 @@
 [Willkommen!](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Willkommen!)
 ### Inhalt
-[Vorüberlegungen zur Anwendbarkeit des Konzepts](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Eine-elektronische-Lernhilfe-f%C3%BCr-Physik%3F)
+[Vorüberlegungen zur Anwendbarkeit des Konzepts für Physik und ähnliche Fächer](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Eine-elektronische-Lernhilfe-f%C3%BCr-Physik%3F)
 
 [Entscheidungsfindung für die verwendeten Programme](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Entscheidungsfindung-f%C3%BCr-die-verwendeten-Programme)
 * [Open Access](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Entscheidungsfindung-f%C3%BCr-die-verwendeten-Programme#open-access)

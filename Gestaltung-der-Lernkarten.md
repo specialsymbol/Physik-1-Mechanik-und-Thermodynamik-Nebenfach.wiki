@@ -41,5 +41,5 @@ Dieser ersetzt sozusagen den Malpunkt: ~ cdot ~ ≙ \`
 * Zusammenhänge können mit Colorierungen verdeutlicht werden!
 * Die große Lücke (`~`) wird auch in Brüchen verwendet, in hoch- bzw. tiefgestellten Ausdrücken wie Grenzen von Integralen, limes oder in Exponenten wird hingegen die kleine Lücke ("\`") verwendet.
 * Es macht Sinn zur besseren Übersichtlichkeit im Formeleditor (also nicht für die dargestellte Formel) vor jedem (Un-)Gleichheitszeichen eine neue Zeile anzufangen, mit Ausnahme des ersten.
-* Klammern können auch einseitig geschrieben werden, indem man eine davon durch `none` ersetzt: `left ( right none`. Dies klappt auch mit senkrechten Strichen: `left none right rline`.
+* Klammern können auch einseitig geschrieben werden, indem man eine davon durch `none` ersetzt: `left ( right none`. Dies klappt insbesondere auch mit senkrechten Strichen: `left none right rline`.
     * Eine weitere Möglichkeit senkrechte Striche in Formeln zu verwenden bietet der Befehl `divides`.

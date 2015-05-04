@@ -1,4 +1,4 @@
-[Willkommen!](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Konzept-der-Umsetzung)
+[Willkommen!](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Willkommen!)
 ### Inhalt
 [Vorüberlegungen zur Anwendbarkeit des Konzepts](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Eine-elektronische-Lernhilfe-f%C3%BCr-Physik%3F)
 

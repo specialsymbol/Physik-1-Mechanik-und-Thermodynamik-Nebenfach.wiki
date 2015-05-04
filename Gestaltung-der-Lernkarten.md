@@ -24,7 +24,7 @@ Gelegentlich ist es sinnvoll, Formelelemente oder mathematische Symbole direkt i
 
 ###Gestaltung der Formeln###
 
-Auch für Formeln gilt: sie sollten so leicht lesbar wie möglich sein. Dies wird wieder durch eine passende Gestaltung erreicht und durch eine geeignete Schriftart unterstützt. Für die Formeln hat sich nach einigen Versuchen ebenfalls eine serifenlose Schriftart von Vorteil erwiesen. Im Fall von LibreOffice lässt sich die im Formeleditor verwendete Schriftart wie folgt ändern: (Neue Seite?).
+Auch für Formeln gilt: sie sollten so leicht lesbar wie möglich sein. Dies wird wieder durch eine passende Gestaltung erreicht und durch eine geeignete Schriftart unterstützt. Für die Formeln hat sich nach einigen Versuchen ebenfalls eine serifenlose Schriftart von Vorteil erwiesen. Im Fall von LibreOffice lässt sich die im Formeleditor verwendete Schriftart wie [hier beschrieben](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/wiki/Seiten-erstellen-in-LibreOffice-Impress#anpassen-der-einstellungen-im-formeleditor) ändern.
 
 Um ein übersichtliches Layout zu erhalten bieten sich mehrere Möglichkeiten an. Zuerst ist es sicher die Strukturierung der Formelelemente an sich, d.h. die sinnvolle Verwendung von Brüchen, Klammern und ähnlichem (Beispiel vielleicht?). Eine weitere Möglichkeit ist die Verwendung von farblicher Kodierung, um beispielsweise Zusammenhänge herauszustellen oder einzelne Komponenten auf einen Blick hervorzuheben.
 Weiterhin kann man im Formeleditor die Abstände zwischen einzelnen Elementen anpassen, jedoch führt das nicht vollständig zu dem erwünschten Ergebnis, so dass man momentan noch manuell Anpassungen vornehmen muß.
@@ -41,3 +41,5 @@ Dieser ersetzt sozusagen den Malpunkt: ~ cdot ~ ≙ \`
 * Zusammenhänge können mit Colorierungen verdeutlicht werden!
 * Die große Lücke (`~`) wird auch in Brüchen verwendet, in hoch- bzw. tiefgestellten Ausdrücken wie Grenzen von Integralen, limes oder in Exponenten wird hingegen die kleine Lücke ("\`") verwendet.
 * Es macht Sinn zur besseren Übersichtlichkeit im Formeleditor (also nicht für die dargestellte Formel) vor jedem (Un-)Gleichheitszeichen eine neue Zeile anzufangen, mit Ausnahme des ersten.
+* Klammern können auch einseitig geschrieben werden, indem man eine davon durch `none` ersetzt: `left ( right none`. Dies klappt auch mit senkrechten Strichen: `left none right rline`.
+    * Eine weitere Möglichkeit senkrechte Striche in Formeln zu verwenden bietet der Befehl `divides`.

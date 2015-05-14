@@ -64,4 +64,5 @@ Hiermit werden sämtliche lokalen Beiträge (**Commits**!) wieder auf Github hoc
 ### Ansehen eines alten Zustands
 
 Möchte man den Stand des Projekts zu einem bestimmten "Zeitpunkt" (festgelegt durch die jeweiligen Commits) wiederherstellen, nutzt man den `checkout`-Befehl. So stellt beispielsweise folgender Befehl die ursprüngliche Fassung des Projekts direkt nach dem ersten Export aus Impress und vor der Weiterverarbeitung durch die erste Fassung des Skripts dar:
+
     git checkout 0a1f779

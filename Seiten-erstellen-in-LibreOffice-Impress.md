@@ -1,4 +1,4 @@
-![Übersicht über Ablauf der Umsetzung - Schritt eins: Lernkarten erstellen in Impress](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/%C3%9Cbersicht.png)
+![Übersicht über Ablauf der Umsetzung - Schritt eins: Lernkarten erstellen in Impress](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/%C3%9Cbersicht_1.png)
 
 Nach dem Starten von LibreOffice Impress sieht man den folgenden Bildschirm:
 

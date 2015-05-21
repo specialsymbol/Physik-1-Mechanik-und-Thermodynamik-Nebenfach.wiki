@@ -1,8 +1,10 @@
 ![Übersicht über Ablauf der Umsetzung - Schritt eins: Lernkarten erstellen in Impress](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/%C3%9Cbersicht_1.png)
 
+## Grundsätzliches Vorgehen zum Erhalt für den Export in Lernkarten geeigneter Tafeln
+
 Nach dem Starten von LibreOffice Impress sieht man den folgenden Bildschirm:
 
-![Auswahl der Seitenvorlage "Title Slide" um eine geeignete Aufteilung der Seite in Bereiche zu erhalten](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_1/Abb_1_1.png)
+![Auswahl der Seitenvorlage "Title Slide" um eine geeignete Aufteilung der Seite in Bereiche zu erhalten](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_1/Abb_1_.png)
 
 Dies ist der Ausgangspunkt. Auf der rechten Seite sieht man die Layoutvorlagen. Als hilfreich hat sich die Verwendung der Vorlage "Title Slide" erwiesen, da diese bereits eine Aufteilung in zwei Bereiche beinhaltet. Ein Linksklick auf die Vorlage wendet diese auf bereits ausgewählte Tafeln an.
 

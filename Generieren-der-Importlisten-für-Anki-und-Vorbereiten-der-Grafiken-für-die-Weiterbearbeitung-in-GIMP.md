@@ -1,6 +1,6 @@
 ![Übersicht über den Arbeitsablauf für die Kartenerstellung - Abschnitt Skript](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/%C3%9Cbersicht_3.png)
 
-Dieser Schritt wird vollständig von einem Batch-Script übernommen:
+Dieser Schritt wird vollständig von einem Batch-Skript übernommen:
 
     @echo off
     cls
@@ -52,6 +52,6 @@ Als Ergebnis erhält man einen Ordner, in welchem die zur Aufteilung vorbereitet
 Einige Punkte, die bei der Anwendung zu beachten sind:
 
 1. Die Datei sollte *ausschließlich* in einem Verzeichnis verwendet werden, welches dediziert für diesen Vorgang verwendet wird! **WARNUNG**: Alle bearbeiteten Verzeichnisse und darin vorhandene *überflüssige* Dateien werden bei Ausführung unwiderruflich gelöscht. Als *überflüssig* gelten alle Dateien, die für den Import in Anki nicht benötigt werden!
-1. ALLE Unterverzeichnisse (mit Ausnahme eines eventuell vorhandenen Verzeichnis `UE`) werden bearbeitet
+1. **Alle** Unterverzeichnisse (mit Ausnahme eines eventuell vorhandenen Verzeichnis namens `UE`) im Exportverzeichnis werden bearbeitet
 1. Eine wiederholte Anwendung ändert an bereits für den Import bzw. die Weiterverarbeitung in GIMP vorbereiteten Dateien nichts, da diese im Unterordner `UE` liegen. Importlisten werden nur geändert wenn der Ordnername identisch zu einem bereits verwendeten ist. Dabei werden die Listen nur erweitert und nicht überschrieben. Eine Aufstellung bereits verwendeter Ordnernamen findet man zusätzlich in der Datei `Verarbeitete Verzeichnisse.txt`
 1. Die Namen der im Ausführungsverzeichnis vorhandenen Unterordner werden für die Benennung der darin vorhandenen Grafiken verwendet, daher ist auf eine sinnvolle Benennung zu achten

@@ -1,3 +1,5 @@
+![Übersicht über den Arbeitsablauf für die Kartenerstellung - Abschnitt Skript](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/%C3%9Cbersicht_3.png)
+
 Dieser Schritt wird vollständig von einem Batch-Script übernommen:
 
     @echo off
@@ -20,8 +22,32 @@ Dieser Schritt wird vollständig von einem Batch-Script übernommen:
     :eof
     endlocal
 
-Dieses Script kann durch einen Doppelklick im Dateiexplorer aufgerufen werden. Hierfür speichert man den Inhalt in einer Datei beispielsweise namens `skript.txt` ab und benennt die Endung der Datei in `.bat` um.
-Selbstverständlich kann die Datei auch aus der Kommandozeile direkt aufgerufen werden.
+Dieses Script kann durch einen Doppelklick im Dateiexplorer aufgerufen werden. Hierfür legt man eine neue, leere Textdatei an
+
+![Anlegen einer neuen Textdatei](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_3/Abb_3_.png)
+
+und benennt diese aussagekräftig:
+
+![Umbenennen der neuen Textdatei](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_3/Abb_3_2.png)
+
+Anschließend öffnet man die neu erstellte Textdatei per Doppelklick oder, sofern sie bereits markiert ist, mit `<Enter>`
+
+![Öffnen der neuen Textdatei](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_3/Abb_3_3.png)
+
+und fügt das Skript, welches oben am Anfang dieses Abschnitts gezeigt wurde, per copy & paste ein:
+
+![Einfügen des Skripts in die neue Textdatei](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_3/Abb_3_4.png)
+
+Anschließend benennt man die Endung der Datei von `.txt` in `.bat` um, damit das Skript ausgeführt werden kann. Da in den meisten Systemen die Dateiendungen automatisch ausgeblendet werden um Fehlbedienungen zu vermeiden, empfiehlt es sich hierfür die Kommandozeile zu benutzen.
+Diese ruft man bei Windows 7 über `Startmenü > All Programs > Accessories > Command Prompt` auf. Alternativ kann man die Tastenkombination `<Windows-Taste>+<r>` benutzen um Programme direkt zu starten und gibt im sich öffnenden Feld `cmd`, gefolgt von der `<Enter>`-Taste ein.
+
+![Aufrufen der Kommandozeile und Umbenennen der Dateiendung sowie Aufruf des Skripts](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_3/Abb_3_5.png)
+
+Selbstverständlich kann die Datei auch aus git kopiert und per Doppelklick aufgerufen werden.
+
+Als Ergebnis erhält man einen Ordner, in welchem die zur Aufteilung vorbereiteten Dateien liegen, sowie mehrere Textdateien, in welchen die Importinformationen für Anki abgelegt sind.
+
+![Resultat nach Ausführen des Skripts](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_3/Abb_3_6.png)
 
 Einige Punkte, die bei der Anwendung zu beachten sind:
 

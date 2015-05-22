@@ -1,3 +1,5 @@
+![Übersicht über den Arbeitsablauf für die Kartenerstellung](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/%C3%9Cbersicht.png)
+
 Im Voraus ist anzumerken dass prinzipiell jedes Programm in jedem einzelnen dieser Schritte durch ein gleichwertiges Programm ersetzt werden kann, sofern die gleiche Funktionalität gegeben ist.
 
 Statt Libreoffice kann man beispielsweise OpenOffice, LaTeX, Powerpoint oder Indesign verwenden, statt Gimp Photoshop und so weiter. Die genauen Vorgänge müssen dann entsprechend modifiziert werden, der grundlegende Ablauf bleibt jedoch der gleiche.

@@ -73,7 +73,7 @@ Zusätzliche Textfelder können bei Bedarf über die hervorgehobene Schaltfläch
 
 Möglicherweise muß man danach per Klick auf das Pfeilsymbol wieder zum Auswahlmodus zurückkehren, in welchem fast alle anderen Tätigkeiten ausgeführt werden:
 
-![Rückkehr zum Auswahlmodus per Klick auf den Pfeil ("Select")](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_1/Abb_1_11.png)
+![Rückkehr zum Auswahlmodus per Klick auf den Pfeil ("Select")](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/png/Abb_1/Abb_1_15.png)
 
 Möchte man mehrere Karten auf einmal erstellen, so muß nicht umständlich jede Tafel per `Insert Slide` hinzugefügt werden, sondern man kann in der Vorschau ("Slide Pane") auf der linken Seite einige auswählen, per `<Strg> + <c>` kopieren und per `<Strg> + <v>` beliebig oft einfügen. Wählt man in der "Slide Pane" alle bereits vorhandenen Tafeln aus (beispielsweise durch `<Strg> + <a>`), kann man so effektiv die Anzahl einfach jeweils verdoppeln (ab einer bestimmten Anzahl von Tafeln benötigt man für flüssiges Arbeiten einen leistungsstarken Rechner - ca. 50-60 Tafeln für übliche Rechner an Hochschulen, ca 140 Tafeln für Multimedia-geeignete PCs).
 

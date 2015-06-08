@@ -1,7 +1,6 @@
 ## Benutzung der Lernhilfe
 
-Es ist also möglich, sich mit Lernkarten effektiv und effizient Faktenwissen anzueignen, welches dann als Grundlage für Verständnis und darauf aufbauend höhere Fähigkeitskonzepte dient:
-![Fähigkeitenpyramide](https://github.com/specialsymbol/Physik-1-Mechanik-und-Thermodynamik-Nebenfach/blob/master/Grafiken%20verwendet%20f%C3%BCr%20Wiki/svg/Pyramide.svg)
+Es ist möglich, sich mit Lernkarten effektiv und effizient Faktenwissen anzueignen, welches dann als Grundlage für Verständnis und darauf aufbauend höhere Fähigkeitskonzepte dient.
 
 Ein optimaler Lernablauf mit den Lernkarten sieht daher wie folgt aus:
 * Besuch der Vorlesung um einen Überblick über den Lernstoff zu erhalten, sowie um ein grundlegendes Verständnis zu erlangen

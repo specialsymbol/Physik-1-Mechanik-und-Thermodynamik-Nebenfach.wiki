@@ -15,7 +15,7 @@ Die von mir verwendeten Programme sind die folgenden:
 * [Libreoffice 4.0](https://de.libreoffice.org/download/libreoffice-still/)
 * [Gimp 2.0](http://www.gimp.org/)
 * [David's Batch Processor (DBP)](http://members.ozemail.com.au/~hodsond/dbp.html)
-* [Anki](http://ankisrs.net/)Anki
+* [Anki](http://ankisrs.net/)
 
 sowie die Kommandozeile von Windows 7.
 

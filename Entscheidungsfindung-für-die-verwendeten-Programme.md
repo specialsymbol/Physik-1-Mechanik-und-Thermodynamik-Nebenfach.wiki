@@ -20,5 +20,7 @@ Die von mir verwendeten Programme sind die folgenden:
 sowie die Kommandozeile von Windows 7.
 
 LibreOffice wurde von mir ausgewählt weil es stabil läuft, eine gute Unterstützung durch die Nutzergemeinde bietet und alle notwendigen Funktionalitäten bietet, insbesondere den Export in aus Folien automatisch erstellte Bilddateien.
+
 Gimp 2.0 ist ein verbreitetes und aktuelles Open Source Bildbearbeitungsprogramm, welches mit DBP eine Stapelverarbeitung bietet, die äußerst nützlich ist.
+
 Anki ist ein Lernkartenprogramm, welches zum einen Open Source ist und zum anderen den automatisierten Import an Grafiken aus Listen mittels HTML erlaubt - ohne diese Eigenschaft wäre das Projekt nicht umsetzbar gewesen. Zusätzlich basiert es auf einem modifizierten Supermemo-Algorithmus und übernimmt so die Verwaltung der Lerninhalte. Durch die Anzeige der angebotenen Zeitabstände ist das Programm besonders transparent und nutzerfreundlich, da so eine bessere Einschätzung der Wiedervorlagezeit vorgenommen werden kann.
